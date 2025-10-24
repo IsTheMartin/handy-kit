@@ -1,4 +1,4 @@
-package com.mrtnmrls.handykit.ui.theme
+package com.mrtnmrls.handykit.core.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
