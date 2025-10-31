@@ -1,7 +1,9 @@
 package com.mrtnmrls.handykit.feature.dashboard.data.datasource
 
+import com.mrtnmrls.handykit.R
 import com.mrtnmrls.handykit.feature.dashboard.domain.model.Tool
 import com.mrtnmrls.handykit.feature.dashboard.domain.model.ToolCategoryType
+import com.mrtnmrls.handykit.feature.dashboard.domain.model.ToolId
 import javax.inject.Inject
 
 class LocalToolsDataSource @Inject constructor() {
@@ -11,37 +13,21 @@ class LocalToolsDataSource @Inject constructor() {
     fun getAllTools(): List<Tool> {
         return listOf(
             Tool(
-                id = "bubble_level",
-                name = "Nivel de Burbuja",
-                description = "Nivel digital con acelerómetro",
-                icon = "level",
-                route = "bubble_level",
-                category = ToolCategoryType.SENSOR
-            ),
-            Tool(
-                id = "light_meter",
-                name = "Medidor de Luz",
-                description = "Mide la intensidad lumínica",
+                id = ToolId.LIGHT_METER.id,
+                name = R.string.tool_light_meter_title,
+                description = R.string.tool_light_meter_description,
                 icon = "light_bulb",
                 route = "light_meter",
                 category = ToolCategoryType.SENSOR
             ),
             Tool(
-                id = "temperature_converter",
-                name = "Conversor Temperatura",
-                description = "Convierte entre C°, F° y K",
+                id = ToolId.TEMPERATURE_CONVERTER.id,
+                name = R.string.tool_temperature_converter_title,
+                description = R.string.tool_temperature_converter_description,
                 icon = "thermostat",
                 route = "temperature_converter",
                 category = ToolCategoryType.CALCULATOR
             ),
-            /*Tool(
-                id = "qr_reader",
-                name = "Lector QR",
-                description = "Escanea códigos QR y barras",
-                icon = "qr_code_scanner",
-                route = "qr_reader",
-                category = ToolCategory.UTILITIES
-            )*/
         )
     }
 

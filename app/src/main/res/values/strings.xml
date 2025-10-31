@@ -1,3 +1,27 @@
 <resources>
-    <string name="app_name">handy-kit</string>
+    <string name="app_name">Handy Kit</string>
+
+    <!-- Common -->
+    <string name="navigate_back">Back</string>
+
+    <!-- Light meter tool -->
+    <string name="tool_light_meter_title">Light meter</string>
+    <string name="tool_light_meter_description">Measures light intensity with your device</string>
+    <string name="tool_light_meter_no_sensor_available">No sensor available</string>
+    <string name="tool_light_meter_loading_sensor">Loading sensor…</string>
+    <string name="tool_light_meter_total_darkness_description">Total darkness</string>
+    <string name="tool_light_meter_very_dark_description">Very dark</string>
+    <string name="tool_light_meter_dark_description">Dark</string>
+    <string name="tool_light_meter_dim_light_description">Dim light</string>
+    <string name="tool_light_meter_interior_lighting_description">Interior lighting</string>
+    <string name="tool_light_meter_well_lit_description">Well lit</string>
+    <string name="tool_light_meter_bright_light_description">Bright light</string>
+    <string name="tool_light_meter_daylight_description">Daylight</string>
+    <string name="tool_light_meter_intense_sunlight_description">Intense sunlight</string>
+
+
+    <!-- Temperature converter tool -->
+    <string name="tool_temperature_converter_title">Temperature converter</string>
+    <string name="tool_temperature_converter_description">Converts temperatures between Celsius, Fahrenheit and Kelvin</string>
+    <string name="tool_temperature_converter_swap_temperature">Swap temperature</string>
 </resources>

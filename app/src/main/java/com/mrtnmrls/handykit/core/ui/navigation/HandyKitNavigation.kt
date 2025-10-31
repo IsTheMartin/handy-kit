@@ -31,6 +31,7 @@ import com.mrtnmrls.handykit.feature.dashboard.domain.model.ToolCategory
 import com.mrtnmrls.handykit.feature.dashboard.presentation.screen.ToolCategoriesDashboardScreen
 import com.mrtnmrls.handykit.feature.dashboard.presentation.screen.ToolsDashboardScreen
 import com.mrtnmrls.handykit.feature.light_meter.presentation.LightMeterScreen
+import com.mrtnmrls.handykit.feature.temperature_converter.presentation.TemperatureConverterScreen
 
 @Composable
 fun HandyKitNavigation() {
@@ -63,6 +64,12 @@ fun HandyKitNavigation() {
 
         composable<NavigationRoutes.LightMeter> {
             LightMeterScreen(
+                onNavigateBack = { navController.popBackStack() }
+            )
+        }
+
+        composable<NavigationRoutes.TemperatureConverter> {
+            TemperatureConverterScreen(
                 onNavigateBack = { navController.popBackStack() }
             )
         }

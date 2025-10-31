@@ -10,6 +10,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.mrtnmrls.handykit.feature.dashboard.domain.model.Tool
+import com.mrtnmrls.handykit.feature.dashboard.domain.model.ToolId
 
 @Composable
 fun ToolsGrid(

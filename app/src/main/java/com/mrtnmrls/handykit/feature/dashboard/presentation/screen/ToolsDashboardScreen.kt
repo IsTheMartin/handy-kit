@@ -19,6 +19,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.mrtnmrls.handykit.feature.dashboard.domain.model.ToolId
 import com.mrtnmrls.handykit.feature.dashboard.presentation.component.ToolsGrid
 import com.mrtnmrls.handykit.feature.dashboard.presentation.effect.ToolsDashboardEffect
 import com.mrtnmrls.handykit.feature.dashboard.presentation.event.ToolDashboardEvent

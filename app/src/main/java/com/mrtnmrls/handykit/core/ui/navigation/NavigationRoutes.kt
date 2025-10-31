@@ -1,5 +1,6 @@
 package com.mrtnmrls.handykit.core.ui.navigation
 
+import com.mrtnmrls.handykit.feature.dashboard.domain.model.ToolId
 import kotlinx.serialization.Serializable
 
 @Serializable
@@ -16,12 +17,17 @@ sealed interface NavigationRoutes {
     @Serializable
     data class LightMeter(val toolId: String) : NavigationRoutes
 
+    @Serializable
+    data class TemperatureConverter(val toolId: String) : NavigationRoutes
+
     companion object {
-        fun getToolRouteById(id: String): NavigationRoutes =
-            when (id) {
-                "light_meter" -> LightMeter(toolId = id)
-                else -> ToolUnderConstruction
-            }
+        private val toolRoutes = mapOf(
+            ToolId.LIGHT_METER.id to { id: String -> LightMeter(toolId = id) },
+            ToolId.TEMPERATURE_CONVERTER.id to { id: String -> TemperatureConverter(toolId = id) }
+        )
+
+        fun getToolRouteById(id: String): NavigationRoutes {
+            return toolRoutes[id]?.invoke(id) ?: ToolUnderConstruction
+        }
     }
 }
-
