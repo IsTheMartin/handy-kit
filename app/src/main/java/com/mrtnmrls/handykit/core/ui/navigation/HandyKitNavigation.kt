@@ -30,6 +30,7 @@ import com.mrtnmrls.handykit.feature.bubble_level.presentation.screen.BubbleLeve
 import com.mrtnmrls.handykit.feature.dashboard.domain.model.ToolCategory
 import com.mrtnmrls.handykit.feature.dashboard.presentation.screen.ToolCategoriesDashboardScreen
 import com.mrtnmrls.handykit.feature.dashboard.presentation.screen.ToolsDashboardScreen
+import com.mrtnmrls.handykit.feature.dice.presentation.DiceScreen
 import com.mrtnmrls.handykit.feature.light_meter.presentation.LightMeterScreen
 import com.mrtnmrls.handykit.feature.temperature_converter.presentation.TemperatureConverterScreen
 
@@ -70,6 +71,12 @@ fun HandyKitNavigation() {
 
         composable<NavigationRoutes.TemperatureConverter> {
             TemperatureConverterScreen(
+                onNavigateBack = { navController.popBackStack() }
+            )
+        }
+
+        composable<NavigationRoutes.Dice> {
+            DiceScreen(
                 onNavigateBack = { navController.popBackStack() }
             )
         }

@@ -24,4 +24,8 @@
     <string name="tool_temperature_converter_title">Temperature converter</string>
     <string name="tool_temperature_converter_description">Converts temperatures between Celsius, Fahrenheit and Kelvin</string>
     <string name="tool_temperature_converter_swap_temperature">Swap temperature</string>
+
+    <!-- Dice tool -->
+    <string name="tool_dice_title">Dice</string>
+    <string name="tool_dice_description">Roll a dice!</string>
 </resources>

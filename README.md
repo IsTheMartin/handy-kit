@@ -28,7 +28,7 @@ Handy Kit is an Android application that serves as a personal toolkit containing
 
 ## 🎨 Screenshots
 
-Working on that
+![Roll a dice](screenshots/rolling_dice.gif)
 
 ## 👤 Author
 

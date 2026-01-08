@@ -20,10 +20,14 @@ sealed interface NavigationRoutes {
     @Serializable
     data class TemperatureConverter(val toolId: String) : NavigationRoutes
 
+    @Serializable
+    data class Dice(val toolId: String) : NavigationRoutes
+
     companion object {
         private val toolRoutes = mapOf(
             ToolId.LIGHT_METER.id to { id: String -> LightMeter(toolId = id) },
-            ToolId.TEMPERATURE_CONVERTER.id to { id: String -> TemperatureConverter(toolId = id) }
+            ToolId.TEMPERATURE_CONVERTER.id to { id: String -> TemperatureConverter(toolId = id) },
+            ToolId.DICE.id to { id: String -> Dice(toolId = id) }
         )
 
         fun getToolRouteById(id: String): NavigationRoutes {

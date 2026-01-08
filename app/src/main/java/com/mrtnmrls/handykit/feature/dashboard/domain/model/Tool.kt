@@ -9,7 +9,6 @@ data class Tool(
     @StringRes val name: Int,
     @StringRes val description: Int,
     val icon: String,
-    val route: String,
     val category: ToolCategoryType,
     val isEnabled: Boolean = true
 )
@@ -17,4 +16,5 @@ data class Tool(
 enum class ToolId(val id: String) {
     LIGHT_METER("light_meter"),
     TEMPERATURE_CONVERTER("temperature_converter"),
+    DICE("dice"),
 }

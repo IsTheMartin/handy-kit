@@ -10,5 +10,6 @@ data class ToolCategory(
 
 enum class ToolCategoryType(val value: String) {
     SENSOR("sensors"),
-    CALCULATOR("calculators")
+    CALCULATOR("calculators"),
+    RAFFLE("raffle");
 }

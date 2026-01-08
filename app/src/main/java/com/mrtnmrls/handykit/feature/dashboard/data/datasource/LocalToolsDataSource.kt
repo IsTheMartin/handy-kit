@@ -17,7 +17,6 @@ class LocalToolsDataSource @Inject constructor() {
                 name = R.string.tool_light_meter_title,
                 description = R.string.tool_light_meter_description,
                 icon = "light_bulb",
-                route = "light_meter",
                 category = ToolCategoryType.SENSOR
             ),
             Tool(
@@ -25,9 +24,15 @@ class LocalToolsDataSource @Inject constructor() {
                 name = R.string.tool_temperature_converter_title,
                 description = R.string.tool_temperature_converter_description,
                 icon = "thermostat",
-                route = "temperature_converter",
                 category = ToolCategoryType.CALCULATOR
             ),
+            Tool(
+                id = ToolId.DICE.id,
+                name = R.string.tool_dice_title,
+                description = R.string.tool_dice_description,
+                icon = "dice",
+                category = ToolCategoryType.RAFFLE
+            )
         )
     }
 

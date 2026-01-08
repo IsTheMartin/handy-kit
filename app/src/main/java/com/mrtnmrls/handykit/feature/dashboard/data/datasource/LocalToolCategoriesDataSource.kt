@@ -21,6 +21,13 @@ class LocalToolCategoriesDataSource @Inject constructor() {
                 description = "Calculator tools",
                 icon = "calculator",
                 type = ToolCategoryType.CALCULATOR
+            ),
+            ToolCategory(
+                id = "raffle",
+                name = "Raffle",
+                description = "Raffle tools",
+                icon = "raffle",
+                type = ToolCategoryType.RAFFLE
             )
         )
     }
